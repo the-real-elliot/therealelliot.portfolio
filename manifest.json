@@ -1,0 +1,13 @@
+{
+  "name": "Elliot — Portfolio",
+  "short_name": "Elliot",
+  "description": "Portfolio of Elliot — Full-Stack Developer & Designer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "favicon.ico", "sizes": "32x32", "type": "image/x-icon" }
+  ]
+}

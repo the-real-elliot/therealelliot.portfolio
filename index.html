@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character set and viewport for responsive design -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO meta tags -->
+  <title>Elliot — Full-Stack Developer & Designer | Portfolio</title>
+  <meta name="description" content="The Real Elliot — Full-Stack Developer & Designer. Portfolio featuring web development projects, UI/UX design, and creative coding." />
+  <meta name="keywords" content="Elliot, portfolio, full-stack developer, web designer, UI, UX, JavaScript, React" />
+  <meta name="author" content="Elliot" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://therealelliot.github.io/portfolio/" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Elliot — Full-Stack Developer & Designer" />
+  <meta property="og:description" content="Portfolio of Elliot — web development, design, and creative coding." />
+  <meta property="og:url" content="https://therealelliot.github.io/portfolio/" />
+  <meta property="og:image" content="assets/images/og-cover.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon & PWA manifest -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Fonts (Google Fonts CDN) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Elliot",
+    "url": "https://therealelliot.github.io/portfolio/",
+    "jobTitle": "Full-Stack Developer & Designer",
+    "sameAs": ["https://github.com/therealelliot", "https://twitter.com/therealelliot"]
+  }
+  </script>
+</head>
+<body>
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Home">
+        <span class="nav__logo-mark">E.</span>
+        <span class="nav__logo-text">Elliot</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/resume/Elliot-Resume.pdf" class="nav__cta" download>Resume</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">Hi, I'm Elliot 👋</p>
+          <h1 class="hero__title">
+            I build <span class="grad">delightful</span> web experiences.
+          </h1>
+          <p class="hero__lede">
+            Full-stack developer & designer crafting fast, accessible, and beautifully-detailed products for the modern web.
+          </p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">See my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="orb orb--a"></div>
+          <div class="orb orb--b"></div>
+          <div class="orb orb--c"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div class="reveal">
+          <h2 class="section__title">About me</h2>
+          <p class="section__lede">
+            I've spent the last 6+ years building for startups and studios — turning fuzzy ideas into shipped products.
+            I care about typography, motion, performance, and getting the details right.
+          </p>
+          <p class="muted">
+            When I'm not coding you'll find me sketching interfaces, brewing pour-over coffee, or contributing to open source.
+          </p>
+        </div>
+        <ul class="stats reveal">
+          <li><strong>6+</strong><span>Years experience</span></li>
+          <li><strong>40+</strong><span>Shipped projects</span></li>
+          <li><strong>15+</strong><span>Happy clients</span></li>
+          <li><strong>∞</strong><span>Cups of coffee</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Selected work</h2>
+          <p class="section__lede">A few recent projects I'm proud of.</p>
+        </header>
+        <div class="projects">
+          <!-- Project cards -->
+          <article class="card reveal">
+            <div class="card__media" style="background-image:url('assets/images/project-1.svg')"></div>
+            <div class="card__body">
+              <h3>Nimbus Analytics</h3>
+              <p>Realtime dashboard for product teams. React, TypeScript, D3.</p>
+              <a href="#" class="card__link">View case study →</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media" style="background-image:url('assets/images/project-2.svg')"></div>
+            <div class="card__body">
+              <h3>Fern & Fable</h3>
+              <p>E-commerce for a boutique bookstore. Next.js, Stripe, Sanity.</p>
+              <a href="#" class="card__link">View case study →</a>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media" style="background-image:url('assets/images/project-3.svg')"></div>
+            <div class="card__body">
+              <h3>Lumen OS</h3>
+              <p>Design system & component library used by 30+ teams.</p>
+              <a href="#" class="card__link">View case study →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section__header reveal">
+          <h2 class="section__title">Skills & tools</h2>
+          <p class="section__lede">The stack I reach for.</p>
+        </header>
+        <ul class="tags reveal">
+          <li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li>
+          <li>PostgreSQL</li><li>Tailwind CSS</li><li>Framer Motion</li>
+          <li>Figma</li><li>GraphQL</li><li>AWS</li><li>Docker</li><li>Playwright</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section--alt">
+      <div class="container contact reveal">
+        <h2 class="section__title">Let's build something.</h2>
+        <p class="section__lede">Open to freelance and full-time opportunities.</p>
+        <a href="mailto:hello@therealelliot.dev" class="btn btn--primary btn--lg">hello@therealelliot.dev</a>
+        <div class="socials">
+          <a href="https://github.com/therealelliot" aria-label="GitHub">GitHub</a>
+          <a href="https://twitter.com/therealelliot" aria-label="Twitter">Twitter</a>
+          <a href="https://linkedin.com/in/therealelliot" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Elliot. Crafted with care.</p>
+      <p>Built with HTML, CSS & JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
